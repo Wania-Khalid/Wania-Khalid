@@ -2,57 +2,57 @@ Wania Khalid
 Python Developer | Data Analysis & Automation Enthusiast
 
 👩‍💻 Summary  
-Self-learning Python developer focused on **data analysis, automation, and web scraping**. Actively building real-world projects to strengthen problem-solving skills and prepare for internships and freelancing opportunities.
+I am a self-learning Python developer focused on data analysis, automation, and web scraping. I actively build small projects to improve my problem-solving skills and prepare for internships and freelance opportunities.
 
 🌐 Connect With Me  
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Wania%20Khalid-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/your-link)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Wania%20Khalid-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/wania-khalid-00a5253b2)
 
 [![GitHub](https://img.shields.io/badge/GitHub-Wania--Khalid-black?style=for-the-badge&logo=github)](https://github.com/Wania-Khalid)
 
 🧠 Skills  
 
 Languages  
-- Python  
-- C++ 
-- OOPS ( C++ and python)
-  
+- 🐍 Python  
+- ⚙️ C++  
+- 🧠 Object-Oriented Programming (C++ & Python)
+
 Data Analysis  
-- Pandas  
-- NumPy  
-- Matplotlib  
+- 📊 Pandas  
+- 🔢 NumPy  
+- 📈 Matplotlib  
 
 Web & APIs  
-- BeautifulSoup  
-- Requests  
-- REST APIs (Basic)
+- 🕷 BeautifulSoup  
+- 🌐 Requests  
+- 🔗 REST APIs (Basic)
 
 Tools  
-- Git & GitHub  
-- VS Code  
-- Canva  
+- 🧰 Git & GitHub  
+- 💻 VS Code  
+- 🎨 Canva  
 
 Database  
-- SQL (Beginner)
+- 🗄 SQL (Beginner)
 
 🚀 Projects  
 
-- Python & C++ Practice Projects  
-  Built small programs to improve logic building and problem-solving skills.
+- 🧮 Python & C++ Practice Projects  
+  I built small programs to improve my logic building and strengthen my programming fundamentals.
 
-- Data Analysis (Basic Level)  
-  Worked with simple datasets using Pandas for cleaning, analysis, and visualization.
+- 📊 Basic Data Analysis Projects  
+  I worked with simple datasets using Pandas for cleaning, analysis, and visualization.
 
-- Web Scraping (Learning Stage)  
-  Created beginner-level scripts using BeautifulSoup to extract data from websites.
-
+- 🕷 Web Scraping Projects (Learning Stage)  
+  I created beginner-level scripts using BeautifulSoup to extract and organize data from websites.
+  
 🎯 Goals  
 
-- Strengthen Python programming skills  
-- Improve Data Analysis and Visualization  
-- Learn advanced SQL and databases  
-- Build real-world internship-ready projects  
-- Improve problem-solving ability  
+- 🐍 Improve my Python development skills  
+- 📊 Strengthen Data Analysis and Visualization  
+- 🗄 Learn advanced SQL and database systems  
+- 🚀 Build real-world, internship-ready projects  
+- 🧠 Improve problem-solving ability
 
 📊 GitHub Stats  
 
@@ -62,8 +62,6 @@ Database
 
 📫 Contact  
 
-- Email: waniakhalid906@gmail.com  
-- GitHub: https://github.com/Wania-Khalid  
-- LinkedIn: https://linkedin.com/in/your-link  
-
- “Consistency beats talent when talent doesn’t stay consistent.”
+- 📧 Email: waniakhalid906@gmail.com  
+- 🐙 GitHub: https://github.com/Wania-Khalid  
+- 💼 LinkedIn: https://www.linkedin.com/in/wania-khalid-00a5253b2  
