@@ -54,12 +54,6 @@ Database
 - 🚀 Build real-world, internship-ready projects  
 - 🧠 Improve problem-solving ability
 
-📊 GitHub Stats  
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Wania-Khalid&show_icons=true&theme=dark)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Wania-Khalid&layout=compact&theme=dark)
-
 📫 Contact  
 
 - 📧 Email: waniakhalid906@gmail.com  
