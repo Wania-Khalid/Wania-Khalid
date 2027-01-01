@@ -1,95 +1,196 @@
 <div align="center">
 
-<!-- Retro-Editorial Browser Frame Top Bar -->
-<table width="100%">
-  <tr>
-    <td width="16%" bgcolor="#D99AA9" align="center"><strong>&lt; &nbsp; &gt; &nbsp; ✦</strong></td>
-    <td width="64%" bgcolor="#FFF9F5" align="center"><code>https://github.com/Wania-Khalid</code></td>
-    <td width="20%" bgcolor="#D99AA9" align="center"><strong>✦ &nbsp; ⌂</strong></td>
-  </tr>
-</table>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=F4EDE7&height=8" width="100%" />
 
-<!-- Wavy Editorial Header + Cursive/Display Typing Line -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:29232B,45:654B5A,80:C97A93,100:F2D8C9&height=215&section=header&text=Wania%20Khalid&fontSize=58&fontColor=FFF9F5&fontAlignY=40&animation=fadeIn" width="100%" alt="Wania Khalid" />
+<br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=700&size=22&pause=1100&color=654B5A&center=true&vCenter=true&width=700&lines=SOFTWARE+ENGINEERING+STUDENT+%E2%9C%A6+GIKI;BACKEND+%26+APIS+%C2%B7+AI+%26+GENERATIVE+AI;BUILDING%2C+LEARNING%2C+EXPLORING." alt="Software engineering student, backend and AI" />
+<img src="https://readme-typing-svg.demolab.com?font=Great+Vibes&size=58&duration=3500&pause=900&color=8B4657&center=true&vCenter=true&width=620&height=82&lines=Wania+Khalid" alt="Wania Khalid" />
 
-<br />
+### SOFTWARE ENGINEERING STUDENT · BACKEND & AI
 
-<!-- Star Divider Strip (Inspired by Reference) -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=C97A93&height=24&section=header&text=%E2%98%85%20%20%E2%98%85%20%20%E2%98%85%20%20%E2%98%85%20%20%E2%98%85%20%20%E2%98%85%20%20%E2%98%85%20%20%E2%98%85%20%20%E2%98%85%20%20%E2%98%85%20%20%E2%98%85&fontSize=12&fontColor=FFF9F5" width="100%" alt="Star divider" />
+<br/>
 
-<br />
+<img src="https://readme-typing-svg.demolab.com?font=DM+Mono&size=15&duration=2800&pause=900&color=65565A&center=true&vCenter=true&width=620&height=28&lines=Building+useful+things%2C+one+idea+at+a+time.;Exploring+backend+systems+and+AI-powered+applications." alt="Short introduction" />
 
-<!-- Single Character / Motion Accent (No extra animals) -->
-<img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="125" alt="Animated cat typing on a keyboard" />
+<br/><br/>
 
-<br /><br />
+<a href="https://github.com/Wania-Khalid">
+  <img src="https://img.shields.io/badge/GitHub-Wania--Khalid-332D30?style=flat-square&logo=github&logoColor=F4EDE7" alt="GitHub"/>
+</a>
+&nbsp;
+<img src="https://img.shields.io/badge/BASED_IN-Pakistan-8B4657?style=flat-square" alt="Based in Pakistan"/>
+&nbsp;
+<img src="https://img.shields.io/badge/FOCUS-Backend%20%26%20AI-74816C?style=flat-square" alt="Backend and AI"/>
 
-<a href="https://github.com/Wania-Khalid"><img src="https://img.shields.io/badge/GITHUB-29232B?style=for-the-badge&logo=github&logoColor=FFF9F5" alt="GitHub" /></a>
-&nbsp;&nbsp;
-<a href="https://www.linkedin.com/"><img src="https://img.shields.io/badge/LINKEDIN-B85D7A?style=for-the-badge&logo=linkedin&logoColor=FFF9F5" alt="LinkedIn" /></a>
+<br/><br/>
 
-<br />
-<sub><strong>SOFTWARE ENGINEERING</strong> &nbsp; ✦ &nbsp; <strong>GIKI</strong> &nbsp; ✦ &nbsp; <em>beetle on the margin</em></sub>
+<img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="125" alt="A small animated cat"/>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=F4EDE7&height=2" width="72%" />
 
 </div>
 
----
+## 01 / About Me
 
-## About Me
+I'm a Software Engineering student at **GIKI**, interested in building practical software and understanding how things work behind the interface.
 
-<table width="100%">
+I enjoy working with Python, backend development, APIs, and AI integrations. I'm continuously learning, experimenting with ideas, and improving the way I build and present software.
+
+## 02 / What I Focus On
+
+<table>
   <tr>
-    <td width="28%" valign="top" bgcolor="#F5E6E8">
-      <strong>ISSUE NO. 01</strong><br />
-      <code>@Wania-Khalid</code><br /><br />
-      <strong>FOCUS</strong><br />
-      Backend · AI · UI Sense
-    </td>
-    <td width="72%" valign="top" bgcolor="#FFF9F5">
-      <p>
-        I'm a Software Engineering student at <strong>GIKI</strong> interested in backend development and AI-driven applications. I enjoy working with APIs, exploring AI integrations, and building practical software projects.
-      </p>
-      <p>
-        I’m a consistent learner who likes understanding how things work, experimenting with new tools, and turning ideas into working applications.
-      </p>
-    </td>
+    <td width="50%" valign="top">
+
+**Backend Development**
+
+Building APIs, working with application logic, authentication, and connecting services.
+
+</td>
+    <td width="50%" valign="top">
+
+**AI-Powered Applications**
+
+Exploring LLM APIs, prompt engineering, and ways to integrate AI into useful products.
+
+</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+
+**Problem Solving**
+
+Strengthening programming fundamentals, OOP, and data structures through practice.
+
+</td>
+    <td width="50%" valign="top">
+
+**Learning by Building**
+
+Turning concepts into small working applications and improving through hands-on work.
+
+</td>
   </tr>
 </table>
 
----
+## 03 / Tech Stack
 
-## What I Focus On
+<p><strong>01 — Programming Languages</strong></p>
+<p>
+  <img src="https://skillicons.dev/icons?i=python,cpp" alt="Python and C++"/>
+</p>
 
-<table width="100%">
+<p><strong>02 — Backend & APIs</strong></p>
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,flask" alt="FastAPI and Flask"/>
+  <br/>
+  <img src="https://img.shields.io/badge/REST%20APIs-8B4657?style=flat-square" alt="REST APIs"/>
+  <img src="https://img.shields.io/badge/SQLAlchemy-65565A?style=flat-square" alt="SQLAlchemy"/>
+  <img src="https://img.shields.io/badge/Stripe-74816C?style=flat-square&logo=stripe&logoColor=white" alt="Stripe"/>
+</p>
+
+<p><strong>03 — AI & Generative AI</strong></p>
+<p>
+  <img src="https://img.shields.io/badge/Gemini%20API-8B4657?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini API"/>
+  <img src="https://img.shields.io/badge/Groq%20API-65565A?style=flat-square" alt="Groq API"/>
+  <img src="https://img.shields.io/badge/LLM%20Integration-74816C?style=flat-square" alt="LLM Integration"/>
+  <img src="https://img.shields.io/badge/Prompt%20Engineering-8B4657?style=flat-square" alt="Prompt Engineering"/>
+</p>
+
+<p><strong>04 — Web Fundamentals</strong></p>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML, CSS and JavaScript"/>
+</p>
+
+<p><strong>05 — Data & Visualization</strong></p>
+<p>
+  <img src="https://img.shields.io/badge/Power%20BI-65565A?style=flat-square&logo=powerbi&logoColor=white" alt="Power BI"/>
+</p>
+
+<p><strong>06 — Cloud & Database Tools</strong></p>
+<p>
+  <img src="https://skillicons.dev/icons?i=supabase" alt="Supabase"/>
+  <img src="https://img.shields.io/badge/Supabase-74816C?style=flat-square&logo=supabase&logoColor=white" alt="Supabase"/>
+</p>
+
+## 04 / Featured Project
+
+<table>
   <tr>
-    <td width="33%" align="center" valign="top" bgcolor="#FFF9F5">
-      <strong>Backend Development</strong><br /><br />
-      Building APIs and working with Python frameworks, application logic and integrations.
-    </td>
-    <td width="33%" align="center" valign="top" bgcolor="#F5E6E8">
-      <strong>AI &amp; Generative AI</strong><br /><br />
-      Exploring LLM integrations, AI-powered features and prompt engineering.
-    </td>
-    <td width="33%" align="center" valign="top" bgcolor="#FFF9F5">
-      <strong>Software Development</strong><br /><br />
-      Strengthening programming fundamentals and learning through hands-on projects.
-    </td>
+    <td width="100%" valign="top">
+
+### Avalanche Donation Platform
+
+A blockchain-based donation platform built around the Avalanche ecosystem.
+
+`Avalanche C-Chain` &nbsp; `Solidity` &nbsp; `Blockchain`
+
+</td>
   </tr>
 </table>
+
+## 05 / Experience
+
+**Backend AI Engineer Intern**  
+**FlyRank** · 2026
+
+Working on backend development and AI-related application workflows as part of a remote internship.
+
+## 06 / Goals
+
+- Grow stronger in backend engineering and API development.
+- Build a deeper understanding of AI/ML concepts and practical integrations.
+- Improve software design, code quality, and problem-solving.
+- Keep building projects that turn learning into something tangible.
+
+## 07 / Current Progress
+
+- Learning through coursework, personal projects, and hands-on development.
+- Practising Python and C++ while strengthening core software engineering concepts.
+- Exploring how backend systems and AI services work together.
+
+## 08 / GitHub Activity
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=E9DDE0&height=3&section=header" width="76%" alt="" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Wania-Khalid&show_icons=true&hide_border=true&bg_color=F4EDE7&title_color=8B4657&text_color=51464A&icon_color=74816C&rank_icon=github" alt="GitHub statistics"/>
+&nbsp;
+<img height="165" src="https://streak-stats.demolab.com?user=Wania-Khalid&hide_border=true&background=F4EDE7&ring=8B4657&fire=8B4657&currStreakLabel=65565A&sideLabels=65565A&currStreakNum=51464A&sideNums=51464A&dates=81777A" alt="GitHub contribution streak"/>
+
+<br/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Wania-Khalid&layout=compact&hide_border=true&bg_color=F4EDE7&title_color=8B4657&text_color=51464A" alt="Most used languages"/>
+
 </div>
 
----
+## 09 / Tools I Use
 
-## Tech Stack
+<div align="center">
 
-<sub>Languages, frameworks and tools I have worked with, grouped by area.</sub>
+<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,canva" alt="Git, GitHub, Docker, VS Code and Canva"/>
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top" bgcolor="#FFF9F5">
-      <h3 align
+</div>
+
+## 10 / Contact Me
+
+I'm open to connecting with fellow developers, learning from others, and discussing ideas around backend development and AI.
+
+<div align="center">
+
+<a href="https://github.com/Wania-Khalid">
+  <img src="https://img.shields.io/badge/GitHub-Visit%20my%20profile-332D30?style=for-the-badge&logo=github&logoColor=white" alt="Visit my GitHub profile"/>
+</a>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+*Always learning. Always building.*
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=F4EDE7&height=8" width="100%" />
+
+</div>
