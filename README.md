@@ -1,190 +1,191 @@
 <div align="center">
 
-# 👩‍💻 Wania Khalid
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=200&color=gradient&text=Wania%20Khalid&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=55&desc=Software%20Engineering%20%7C%20Backend%20%7C%20AI&descAlignY=75&descSize=17" />
 
-### Python Developer · AI Automation · Data Analysis · Backend & Design Enthusiast
+### Software Engineering Student | Python Developer | Backend & AI
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2EA0E1&center=true&vCenter=true&width=600&lines=Building+AI+Automation+Pipelines;Backend+Development+with+Flask+%26+APIs;Turning+Data+into+Insights;Always+Learning%2C+Always+Building" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2EA0E1&center=true&vCenter=true&width=600&lines=Building+Backend+Applications;Exploring+AI+%26+LLM+Integrations;Developing+APIs+with+Python;Learning+by+Building+Real+Projects" />
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:waniakhalid906@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Wania-Khalid)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wania-khalid-00a5253b2)
+<br/>
+
+<a href="https://github.com/Wania-Khalid">
+<img src="https://img.shields.io/badge/GitHub-Wania--Khalid-181717?style=for-the-badge&logo=github" />
+</a>
+<a href="https://www.linkedin.com/in/wania-khalid-00a5253b2">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+<a href="mailto:waniakhalid906@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
 </div>
 
 ---
 
-## 🧠 About Me
+## 👩‍💻 About Me
 
-I am a self-learning developer building expertise in **Python development, AI automation, data analysis, and software engineering fundamentals**.
+I'm a Software Engineering student at **Ghulam Ishaq Khan Institute (GIKI)** with an interest in backend development, artificial intelligence and building practical software applications.
 
-Over time, I have progressed from foundational programming exercises to **structured projects involving backend systems, LLM integration, and automation workflows**. I enjoy learning by building real projects and deepening my understanding of how software systems are designed and scaled.
+I primarily work with Python, developing backend applications, integrating APIs and experimenting with LLM-powered systems.
 
----
-
-## 🚀 What I Focus On
-
-```text
-🐍  Python development & problem solving
-🤖  AI-powered automation systems
-🔌  Backend development (Flask & APIs)
-📊  Data analysis & visualization
-🎨  UI/UX design fundamentals
-📚  Continuous learning through projects
-```
+I enjoy exploring how things work behind the scenes, learning new technologies and turning ideas into functional projects.
 
 ---
 
-## 🛠️ Tech Stack
+## ⚡ What I'm Interested In
+
+- 🐍 Python Development
+- 🔌 Backend Development & REST APIs
+- 🤖 Generative AI & LLM Integration
+- ⚙️ AI Automation
+- 🗄️ Database Management
+- 🌐 Blockchain & Web3
+- 🌱 Open-Source Development
+
+---
+
+## 🛠️ Technologies & Tools
 
 <div align="center">
 
-**Programming & Core Skills**
+### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=py,cpp" />
+<img src="https://skillicons.dev/icons?i=python,cpp" />
 
-`Python (Primary)` · `C++` · `OOP` · `Problem Solving & Logic Building`
+### Backend Development
 
-<br/>
+<img src="https://skillicons.dev/icons?i=fastapi,flask" />
 
-**Backend & AI Systems**
+### AI & Integrations
 
-<img src="https://skillicons.dev/icons?i=flask" />
+<img src="https://skillicons.dev/icons?i=google" />
 
-`Flask` · `REST API Integration` · `LLM Integration (OpenAI / Groq)` · `Prompt Engineering` · `Automation Pipeline Design`
+`Gemini API` · `Groq API` · `LLM Integration` · `Prompt Engineering`
 
-<br/>
+### Development Tools
 
-**Data & Analysis**
+<img src="https://skillicons.dev/icons?i=git,github,docker,vscode" />
 
-<img src="https://skillicons.dev/icons?i=python" />
+### Other Technologies
 
-`Pandas` · `NumPy` · `Matplotlib`
-
-<br/>
-
-**Web & Scraping**
-
-`BeautifulSoup` · `Requests (HTTP Handling)`
-
-<br/>
-
-**Databases**
-
-<img src="https://skillicons.dev/icons?i=mysql" />
-
-`SQL (Beginner Level)`
-
-<br/>
-
-**Design & Creativity Tools**
-
-<img src="https://skillicons.dev/icons?i=figma" />
-
-`Figma (UI/UX, Wireframing, Prototyping)` · `Canva (Graphics & Visual Design)`
-
-<br/>
-
-**Engineering / CAD Tools**
-
-`SolidWorks (Basic 3D Modeling & CAD Design)`
-
-<br/>
-
-**Tools & Workflow**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode" />
-
-`Git & GitHub` · `VS Code` · `Jupyter Notebook` · `Debugging & Logging Systems` · `Prompt Engineering Techniques`
+`SQLAlchemy` · `Stripe API` · `Supabase` · `Power BI` · `HTML` · `CSS` · `JavaScript (Basics)` · `Canva`
 
 </div>
 
 ---
 
-## 📂 Projects
+## 🚀 Featured Projects
 
-### ✍️ AI Automation System — Automated Copywriter
-An AI-powered content generation system that converts structured input into high-quality written content using LLMs.
+### 01. FlyRank — Metering & Billing API
 
-| Area | Description |
-|---|---|
-| 🧠 Prompt Engineering | Structured pipeline for building optimized prompts |
-| 📄 CSV Automation | Bulk content generation from structured input |
-| 🔁 Validation & Retry | Mechanism for handling failed or invalid output |
-| 🧩 Modular Backend | Clean, extensible system design |
-| 📤 Structured Output | Consistent, exportable AI-generated content |
+A backend API for usage-based billing, subscription management and API consumption tracking.
 
-### 📊 Data Analysis Projects
-- Data cleaning and preprocessing
-- Exploratory data analysis (EDA)
-- Visualizations using Matplotlib
-- Insight generation from small datasets
+**Built with:** Python · FastAPI · SQLAlchemy · Stripe · Docker
 
-### 🕷️ Web Scraping Projects
-- Extracted data from websites using BeautifulSoup
-- Parsed HTML structures
-- Organized scraped data into usable formats
-
-### 🧮 Programming Practice
-- Python and C++ logic building
-- OOP-based exercises
-- Problem-solving challenges
+- Developed API-key-based authentication.
+- Implemented usage tracking and quota management.
+- Integrated Stripe Checkout and webhooks.
+- Worked on subscription plans and billing workflows.
+- Used Docker Compose for application setup.
 
 ---
 
-## 🎯 Goals
+### 02. Avalanche — Blockchain Donation Platform
 
-- [ ] Become strong in backend development (Flask + APIs)
-- [ ] Build advanced AI automation systems
-- [ ] Learn advanced SQL and databases
-- [ ] Improve system design understanding
-- [ ] Build internship-ready, production-level projects
-- [ ] Strengthen problem-solving and coding fluency
+A blockchain-based donation platform exploring transparent transactions and decentralized applications.
 
----
+**Technologies:** Avalanche C-Chain · Solidity
 
-## 📈 Current Progress
-
-I am currently transitioning from beginner-level programming to **structured software engineering and AI-based system development**.
-
-**Recent focus areas:**
-- Building modular AI pipelines
-- Understanding backend architecture
-- Working with APIs and automation systems
-- Improving code structure and scalability
+- Explored blockchain-based donation workflows.
+- Worked around decentralized transaction concepts.
+- Focused on transparency and smart-contract-based interactions.
 
 ---
 
-## 📊 GitHub Stats
+### 03. Amnesiac — AI Chatbot
+
+A Flask-based chatbot integrating an LLM for conversational responses.
+
+**Built with:** Python · Flask · Groq API
+
+- Integrated an LLM API for generating responses.
+- Developed backend routes and chatbot functionality.
+- Worked with prompt-based response generation.
+
+---
+
+### 04. Automated Copywriter — AI Content Generation
+
+An AI-powered content generation application that generates written content using structured inputs.
+
+**Built with:** Python · Flask · Gemini API
+
+- Integrated Google's Gemini API.
+- Developed structured prompt workflows.
+- Implemented automated content generation.
+- Worked on modular backend functionality.
+
+---
+
+### 05. Bug Triage AI
+
+An AI-based project exploring automated software bug classification and triage.
+
+**Built with:** Python · AI/ML
+
+---
+
+### 06. Family Tree Management System
+
+A C++ application implementing data structures and object-oriented programming concepts to manage family relationships.
+
+**Built with:** C++ · OOP · Data Structures
+
+---
+
+## 💼 Experience
+
+### Backend AI Engineer Intern — FlyRank
+
+- Worked on backend application development using Python and FastAPI.
+- Developed and integrated API functionality.
+- Worked with authentication and database integration.
+- Explored application architecture and deployment workflows.
+
+---
+
+## 🌱 Currently Learning
+
+- Advanced Python and backend development
+- Data Structures & Algorithms
+- API design and software architecture
+- Machine Learning fundamentals
+- AI agents and automation
+- Open-source collaboration
+
+---
+
+## 📊 GitHub Statistics
 
 <div align="center">
+
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=Wania-Khalid&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Wania-Khalid&layout=compact&theme=tokyonight&hide_border=true" />
-</div>
 
----
+<br/><br/>
 
-## 🧰 Tools I Use
-
-<div align="center">
-<img src="https://skillicons.dev/icons?i=python,flask,git,github,vscode,figma" />
-</div>
-
-<div align="center">
-
-`Canva` · `SolidWorks` · `Jupyter Notebook`
+<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=Wania-Khalid&theme=tokyonight&hide_border=true" />
 
 </div>
 
 ---
 
-## 📫 Contact
+## 🐍 Contribution Activity
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-waniakhalid906%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:waniakhalid906@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Wania--Khalid-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Wania-Khalid)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Wania%20Khalid-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wania-khalid-00a5253b2)
+<img width="90%" src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" />
 
 </div>
 
@@ -192,8 +193,10 @@ I am currently transitioning from beginner-level programming to **structured sof
 
 <div align="center">
 
-### 💡 Closing Note
+### ✨ Learning. Building. Improving.
 
-*I am focused on building practical skills through real projects and continuously improving my ability to design and develop software systems that solve real problems.*
+*Interested in building practical software, exploring new technologies and contributing to meaningful projects.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" />
 
 </div>
