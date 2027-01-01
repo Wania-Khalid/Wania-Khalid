@@ -1,202 +1,129 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=200&color=gradient&text=Wania%20Khalid&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=55&desc=Software%20Engineering%20%7C%20Backend%20%7C%20AI&descAlignY=75&descSize=17" />
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Panda.png" width="110" alt="animated panda" />
 
-### Software Engineering Student | Python Developer | Backend & AI
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=36&duration=3000&pause=2000&color=8E54E9&center=true&vCenter=true&width=600&height=60&lines=Wania+Khalid" alt="Wania Khalid" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2EA0E1&center=true&vCenter=true&width=600&lines=Building+Backend+Applications;Exploring+AI+%26+LLM+Integrations;Developing+APIs+with+Python;Learning+by+Building+Real+Projects" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=4776E6&center=true&vCenter=true&width=600&lines=Software+Engineering+Student;Backend+Development;AI+%26+Generative+AI;Always+Learning+Something+New" alt="Software Engineering Student, Backend Development, AI and Generative AI" />
 
-<br/>
-
-<a href="https://github.com/Wania-Khalid">
-<img src="https://img.shields.io/badge/GitHub-Wania--Khalid-181717?style=for-the-badge&logo=github" />
-</a>
-<a href="https://www.linkedin.com/in/wania-khalid-00a5253b2">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-</a>
-<a href="mailto:waniakhalid906@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-4776E6?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/wania-khalid-00a5253b2)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-24283b?style=flat-square&logo=github)](https://github.com/Wania-Khalid)
 
 </div>
 
----
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Cat.png" width="36" alt="cat" /> About Me
 
-## 👩‍💻 About Me
+I'm a Software Engineering student at **GIKI** interested in backend development and AI-driven applications. I enjoy working with APIs, exploring AI integrations, and building practical software projects.
 
-I'm a Software Engineering student at **Ghulam Ishaq Khan Institute (GIKI)** with an interest in backend development, artificial intelligence and building practical software applications.
+- Currently exploring backend development and Generative AI.
+- Interested in building useful applications with Python and APIs.
+- Always learning and improving through hands-on projects.
 
-I primarily work with Python, developing backend applications, integrating APIs and experimenting with LLM-powered systems.
+<p align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Snake.png" width="45" alt="snake" /></p>
 
-I enjoy exploring how things work behind the scenes, learning new technologies and turning ideas into functional projects.
-
----
-
-## ⚡ What I'm Interested In
-
-- 🐍 Python Development
-- 🔌 Backend Development & REST APIs
-- 🤖 Generative AI & LLM Integration
-- ⚙️ AI Automation
-- 🗄️ Database Management
-- 🌐 Blockchain & Web3
-- 🌱 Open-Source Development
-
----
-
-## 🛠️ Technologies & Tools
+## Technical Skills
 
 <div align="center">
 
-### Programming Languages
-
-<img src="https://skillicons.dev/icons?i=python,cpp" />
-
-### Backend Development
-
-<img src="https://skillicons.dev/icons?i=fastapi,flask" />
-
-### AI & Integrations
-
-<img src="https://skillicons.dev/icons?i=google" />
-
-`Gemini API` · `Groq API` · `LLM Integration` · `Prompt Engineering`
-
-### Development Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,vscode" />
-
-### Other Technologies
-
-`SQLAlchemy` · `Stripe API` · `Supabase` · `Power BI` · `HTML` · `CSS` · `JavaScript (Basics)` · `Canva`
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+<h4>Languages</h4>
+<p>
+<img src="https://img.shields.io/badge/Python-24283b?style=for-the-badge&logo=python&logoColor=8E54E9" alt="Python" />
+<img src="https://img.shields.io/badge/C%2B%2B-24283b?style=for-the-badge&logo=cplusplus&logoColor=8E54E9" alt="C++" />
+</p>
+</td>
+<td width="50%" align="center" valign="top">
+<h4>Backend &amp; APIs</h4>
+<p>
+<img src="https://img.shields.io/badge/FastAPI-24283b?style=for-the-badge&logo=fastapi&logoColor=8E54E9" alt="FastAPI" />
+<img src="https://img.shields.io/badge/Flask-24283b?style=for-the-badge&logo=flask&logoColor=8E54E9" alt="Flask" />
+<img src="https://img.shields.io/badge/SQLAlchemy-24283b?style=for-the-badge&logo=sqlalchemy&logoColor=8E54E9" alt="SQLAlchemy" />
+<img src="https://img.shields.io/badge/REST%20APIs-24283b?style=for-the-badge" alt="REST APIs" />
+<img src="https://img.shields.io/badge/Stripe-24283b?style=for-the-badge&logo=stripe&logoColor=8E54E9" alt="Stripe" />
+</p>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<h4>AI &amp; Generative AI</h4>
+<p>
+<img src="https://img.shields.io/badge/Gemini%20API-24283b?style=for-the-badge&logo=googlegemini&logoColor=8E54E9" alt="Gemini API" />
+<img src="https://img.shields.io/badge/Groq%20API-24283b?style=for-the-badge" alt="Groq API" />
+<img src="https://img.shields.io/badge/LLM%20Integration-24283b?style=for-the-badge" alt="LLM Integration" />
+<img src="https://img.shields.io/badge/Prompt%20Engineering-24283b?style=for-the-badge" alt="Prompt Engineering" />
+</p>
+</td>
+<td width="50%" align="center" valign="top">
+<h4>Web Development</h4>
+<p>
+<img src="https://img.shields.io/badge/HTML-24283b?style=for-the-badge&logo=html5&logoColor=8E54E9" alt="HTML" />
+<img src="https://img.shields.io/badge/CSS-24283b?style=for-the-badge&logo=css&logoColor=8E54E9" alt="CSS" />
+<img src="https://img.shields.io/badge/JavaScript-24283b?style=for-the-badge&logo=javascript&logoColor=8E54E9" alt="JavaScript" />
+</p>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<h4>Databases &amp; Data</h4>
+<p>
+<img src="https://img.shields.io/badge/Supabase-24283b?style=for-the-badge&logo=supabase&logoColor=8E54E9" alt="Supabase" />
+<img src="https://img.shields.io/badge/Power%20BI-24283b?style=for-the-badge" alt="Power BI" />
+</p>
+</td>
+<td width="50%" align="center" valign="top">
+<h4>Tools &amp; Platforms</h4>
+<p>
+<img src="https://img.shields.io/badge/Git-24283b?style=for-the-badge&logo=git&logoColor=8E54E9" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-24283b?style=for-the-badge&logo=github&logoColor=8E54E9" alt="GitHub" />
+<img src="https://img.shields.io/badge/Docker-24283b?style=for-the-badge&logo=docker&logoColor=8E54E9" alt="Docker" />
+<img src="https://img.shields.io/badge/VS%20Code-24283b?style=for-the-badge" alt="VS Code" />
+<img src="https://img.shields.io/badge/Canva-24283b?style=for-the-badge" alt="Canva" />
+</p>
+</td>
+</tr>
+</table>
 
 </div>
 
----
+<p align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Snake.png" width="45" alt="snake" /></p>
 
-## 🚀 Featured Projects
+## Featured Project
 
-### 01. FlyRank — Metering & Billing API
+<table>
+<tr>
+<td>
+<h3>Avalanche Donation Platform</h3>
+<p>A blockchain-based donation platform built around the Avalanche ecosystem.</p>
+<p><code>Solidity</code> <code>Avalanche C-Chain</code></p>
+</td>
+</tr>
+</table>
 
-A backend API for usage-based billing, subscription management and API consumption tracking.
+## Experience
 
-**Built with:** Python · FastAPI · SQLAlchemy · Stripe · Docker
+**Backend AI Engineer Intern — FlyRank**<br/>
+Worked on backend development and AI-related application features.
 
-- Developed API-key-based authentication.
-- Implemented usage tracking and quota management.
-- Integrated Stripe Checkout and webhooks.
-- Worked on subscription plans and billing workflows.
-- Used Docker Compose for application setup.
+## Currently Learning
 
----
+- Backend development
+- Artificial Intelligence and Machine Learning
+- Generative AI and API integrations
+- Blockchain development
 
-### 02. Avalanche — Blockchain Donation Platform
+<p align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Snake.png" width="45" alt="snake" /></p>
 
-A blockchain-based donation platform exploring transparent transactions and decentralized applications.
-
-**Technologies:** Avalanche C-Chain · Solidity
-
-- Explored blockchain-based donation workflows.
-- Worked around decentralized transaction concepts.
-- Focused on transparency and smart-contract-based interactions.
-
----
-
-### 03. Amnesiac — AI Chatbot
-
-A Flask-based chatbot integrating an LLM for conversational responses.
-
-**Built with:** Python · Flask · Groq API
-
-- Integrated an LLM API for generating responses.
-- Developed backend routes and chatbot functionality.
-- Worked with prompt-based response generation.
-
----
-
-### 04. Automated Copywriter — AI Content Generation
-
-An AI-powered content generation application that generates written content using structured inputs.
-
-**Built with:** Python · Flask · Gemini API
-
-- Integrated Google's Gemini API.
-- Developed structured prompt workflows.
-- Implemented automated content generation.
-- Worked on modular backend functionality.
-
----
-
-### 05. Bug Triage AI
-
-An AI-based project exploring automated software bug classification and triage.
-
-**Built with:** Python · AI/ML
-
----
-
-### 06. Family Tree Management System
-
-A C++ application implementing data structures and object-oriented programming concepts to manage family relationships.
-
-**Built with:** C++ · OOP · Data Structures
-
----
-
-## 💼 Experience
-
-### Backend AI Engineer Intern — FlyRank
-
-- Worked on backend application development using Python and FastAPI.
-- Developed and integrated API functionality.
-- Worked with authentication and database integration.
-- Explored application architecture and deployment workflows.
-
----
-
-## 🌱 Currently Learning
-
-- Advanced Python and backend development
-- Data Structures & Algorithms
-- API design and software architecture
-- Machine Learning fundamentals
-- AI agents and automation
-- Open-source collaboration
-
----
-
-## 📊 GitHub Statistics
+## GitHub Statistics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Wania-Khalid&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Wania-Khalid&show_icons=true&theme=transparent&hide_border=true&title_color=8E54E9&icon_color=4776E6&text_color=888888" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Wania-Khalid&layout=compact&theme=transparent&hide_border=true&title_color=8E54E9&icon_color=4776E6&text_color=888888" alt="Top languages" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Wania-Khalid&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="165" src="https://streak-stats.demolab.com/?user=Wania-Khalid&theme=transparent&hide_border=true&ring=8E54E9&fire=4776E6&currStreakLabel=8E54E9" alt="Contribution streak" />
 
-<br/><br/>
-
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=Wania-Khalid&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 🐍 Contribution Activity
-
-<div align="center">
-
-<img width="90%" src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" />
-
-</div>
-
----
-
-<div align="center">
-
-### ✨ Learning. Building. Improving.
-
-*Interested in building practical software, exploring new technologies and contributing to meaningful projects.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" />
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Paw%20Prints.png" width="50" alt="paw prints" />
 
 </div>
